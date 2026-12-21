@@ -32,11 +32,13 @@ At the product level, leadership splits between two items: **The Thai Chicken Pi
 
 **Page 1 — Home: Sales Overview & Trends**  
 Displays headline 2015 KPIs, weekly and monthly order trends, category and size breakdowns, and interactive category and date filters.  
-[Dán ảnh tấm Home (165800) vào đây]
+<img width="1330" height="730" alt="Screenshot 2026-12-18 165800" src="https://github.com/user-attachments/assets/3e0672a6-043c-49e8-a484-46315d636914" />
+
 
 **Page 2 — Best/Worst Sellers: Product Performance**  
 Compares the Top 5 and Bottom 5 pizzas across revenue, unit quantity, and total orders, highlighting The Thai Chicken Pizza, The Classic Deluxe Pizza, and The Brie Carre Pizza.  
-[Dán ảnh tấm Best/Worst Sellers (165819) vào đây]
+<img width="1333" height="742" alt="Screenshot 2026-12-18 165819" src="https://github.com/user-attachments/assets/1e08b0a1-777f-489a-bf9e-fc8b7da9b7d9" />
+
 
 ---
 
