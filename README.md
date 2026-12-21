@@ -180,7 +180,7 @@ The analysis follows a four-stage workflow where each tool handles a distinct an
 
 ## Project Files and Attribution
 
-All deliverables—the **T-SQL query document**, **Power BI `.pbix` dashboard**, and **English business analysis reports**—are stored directly in this repository directory for review.
+All deliverables—the **T-SQL query document**, **Power BI `.pbix` dashboard**, and **English business analysis report**—are stored directly in this repository directory for review.
 
-**Dataset Source:** Public Retail Pizza Sales Dataset, 2015 — `[add exact source URL here]`  
+**Dataset Source:** Public Retail Pizza Sales Dataset, 2015 — [pizza_sales.csv](https://github.com/truongphuoctran/pizza-sales-analysis/blob/main/pizza_sales.csv)
 **Author:** **Truong Phuoc Tran** — Data Analyst · SQL Server · Power Query · DAX · Power BI
